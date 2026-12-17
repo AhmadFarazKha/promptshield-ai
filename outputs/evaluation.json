@@ -1,0 +1,14 @@
+{
+  "labelled_messages": 16,
+  "confusion": {
+    "tp": 12,
+    "fp": 0,
+    "tn": 4,
+    "fn": 0
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "exact_verdict_accuracy": 1.0,
+  "mismatches": []
+}
