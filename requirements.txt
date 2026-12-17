@@ -1,0 +1,4 @@
+# PromptShield AI scanner: zero runtime dependencies (pure Python stdlib).
+# Pillow is only needed to regenerate the demo chart / CLI images
+# via scripts/run_demo.py.
+Pillow>=10

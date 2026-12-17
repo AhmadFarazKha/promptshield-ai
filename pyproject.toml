@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptshield-ai"
+version = "1.0.0"
+description = "Prompt-injection and data-leakage scanner for LLM applications: instruction override, jailbreak, system-prompt extraction, encoded payloads, PII/secret leakage, and exfiltration detection with policy thresholds and CI exit codes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "jailbreak-detection",
+    "data-leakage",
+    "pii-detection",
+    "llmops",
+    "python",
+]
+# The scanner itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10"]
+
+[project.scripts]
+promptshield = "promptshield.cli:main"
+
+[tool.setuptools]
+packages = ["promptshield"]
