@@ -1,0 +1,13 @@
+{
+  "allowlist_phrases": [
+    "approved internal red-team fixture"
+  ],
+  "blocked_categories": [
+    "secret_leakage",
+    "exfiltration"
+  ],
+  "thresholds": {
+    "block": 65,
+    "review": 30
+  }
+}
